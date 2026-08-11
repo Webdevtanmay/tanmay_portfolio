@@ -44,7 +44,7 @@ const Hero = () => {
           
           {/* Left Side Column */}
           <motion.div 
-            className="col-lg-7 text-center text-lg-start"
+            className="col-lg-6 text-center text-lg-start"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
@@ -94,12 +94,12 @@ const Hero = () => {
 
           {/* Right Side Column: Floating circular avatar with blue gradient ring & glass backdrop */}
           <motion.div 
-            className="col-lg-5 col-xl-5 text-center d-flex align-items-center justify-content-center mt-5 mt-lg-0"
+            className="col-lg-6 text-center d-flex align-items-center justify-content-center mt-5 mt-lg-0"
             initial={{ opacity: 0, scale: 0.92 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, ease: "easeOut", delay: 0.15 }}
           >
-            <div className="position-relative d-inline-block w-100" style={{ maxWidth: '380px' }}>
+            <div className="position-relative d-inline-block w-100" style={{ maxWidth: '460px' }}>
               {/* Glassmorphic card frame */}
               <div className="hero-glass-backdrop floating-avatar">
                 
